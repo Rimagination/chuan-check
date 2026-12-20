@@ -8,9 +8,15 @@
 
 # Chuan Check
 
-Chuan Check 是一个面向论文和稿件的证据优先审查 skill，支持外部学术诚信调查与作者自检。它从原文、源数据、代码、图像、公式和参考文献出发，逐项记录可复核事实，并按问题需要核对作者网络、出版流程和官方后续记录。
+**投稿前自检或复核一篇已发表的论文。** 提供论文 PDF、DOI 或稿件，指定要检查的图表、数据、方法或引用。Chuan Check 会区分可复核的事实、需要作者说明的问题和暂时没有证据支持的推测。
 
-姓名、国籍、机构、跨国合作、产出模式和网络信息都可以作为中性线索，帮助发现同名消歧、潜在来源、共同编辑、异常引用或后续官方记录。它们的作用是扩大检索和建立关联，最终判断仍须回到具体文章、可靠身份锚点和可复核材料。
+**Research integrity checks for manuscripts and published papers.** Ask the agent to compare a figure, calculation or citation with the underlying evidence. Record page numbers, what can be verified and what still needs clarification. A discrepancy alone does not establish misconduct.
+
+> Compare the sample sizes in Table 1, Figure 2 and the methods. Cite the page for each count and check whether exclusions explain any differences.
+
+[核查清单 / Checklist](references/investigation-checklist.md) · [证据记录 / Evidence ledger](references/evidence-ledger.md)
+
+姓名、单位与合作关系只用于核对身份和查找材料。对论文的判断应以原文、数据和可核实的记录为依据。
 
 ## 一分钟开始
 
