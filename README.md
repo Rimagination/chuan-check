@@ -8,13 +8,11 @@
 
 # Chuan Check
 
+**简体中文** · [English](./README.en.md)
+
 **投稿前自检或复核一篇已发表的论文。** 提供论文 PDF、DOI 或稿件，指定要检查的图表、数据、方法或引用。Chuan Check 会区分可复核的事实、需要作者说明的问题和暂时没有证据支持的推测。
 
-**Research integrity checks for manuscripts and published papers.** Ask the agent to compare a figure, calculation or citation with the underlying evidence. Record page numbers, what can be verified and what still needs clarification. A discrepancy alone does not establish misconduct.
-
-> Compare the sample sizes in Table 1, Figure 2 and the methods. Cite the page for each count and check whether exclusions explain any differences.
-
-[核查清单 / Checklist](references/investigation-checklist.md) · [证据记录 / Evidence ledger](references/evidence-ledger.md)
+[一分钟开始](#一分钟开始) · [核查清单](references/investigation-checklist.md) · [证据账本](references/evidence-ledger.md)
 
 姓名、单位与合作关系只用于核对身份和查找材料。对论文的判断应以原文、数据和可核实的记录为依据。
 
@@ -26,6 +24,17 @@
 请帮我安装这个 skill：
 https://github.com/Rimagination/chuan-check
 ```
+
+提供你有权分享的论文 PDF 或已脱敏稿件，先试一次样本量核对。可将示例中的图表号换成实际编号。
+
+```text
+用 Chuan Check 核对表 1、图 2 和方法部分的样本量。
+逐项标出原文页码，检查排除标准或缺失值能否解释差异，列明仍需确认的信息。
+```
+
+**预期结果**是一组能回到原文复查的记录。样本量不同可能来自入组标准或分析子集，一处差异不足以认定学术不端。
+
+## 使用案例
 
 然后提供论文 PDF、DOI、期刊页面或待自检稿件。可以说明重点和输出形式；未说明用途时，skill 会先做中性论文级核查：
 
@@ -39,7 +48,7 @@ https://github.com/Rimagination/chuan-check
 请用 Chuan Check 自检这篇稿件，核对源数据、公式和代码，列出可复现的问题、影响范围与修订动作。
 ```
 
-## 它能做什么
+### 它能做什么
 
 - 逐页核对研究对象、地点、时间、样本量、变量定义和结论是否一致
 - 检查公式、统计量、标准误、p 值、样本数、图表和正文之间的内部一致性
@@ -50,6 +59,20 @@ https://github.com/Rimagination/chuan-check
 - 核对 DOI、作者单位、ORCID、引用关系和期刊后续通知
 - 区分论文原文硬证据、网络线索、合理替代解释和待核查问题
 - 输出快速核查、作者自检修订清单、调查备忘录、编辑部材料或后续追踪
+
+## 输出内容
+
+输出按任务选择。完整调查或自检可包括：
+
+- 前情与审查对象
+- 硬证据发现
+- 原文来源与逐项定位
+- 数值、表格和公式复核
+- 图像或文本来源核对
+- 作者与引用网络线索
+- 出版流程和官方后续记录
+- 风险分级、局限和下一步核查请求
+- 已确认问题的修订动作、重算范围和修订后验证（作者自检）
 
 ## 核心原则
 
@@ -69,7 +92,7 @@ Chuan Check 默认遵循一条证据链：
 - 替代解释
 - 证据等级与当前状态
 
-## 证据等级
+### 证据等级
 
 | 等级 | 含义 |
 | --- | --- |
@@ -90,30 +113,7 @@ Chuan Check 默认遵循一条证据链：
 6. 关键发现再做独立视角复核；按需扩展作者、引用网络和出版流程。
 7. 给每项发现分级，并为作者自检列出修订与修订后验证。
 
-## 输出内容
-
-输出按任务选择。完整调查或自检可包括：
-
-- 前情与审查对象
-- 硬证据发现
-- 原文来源与逐项定位
-- 数值、表格和公式复核
-- 图像或文本来源核对
-- 作者与引用网络线索
-- 出版流程和官方后续记录
-- 风险分级、局限和下一步核查请求
-- 已确认问题的修订动作、重算范围和修订后验证（作者自检）
-
-详细模板见：
-
-- [`SKILL.md`](SKILL.md)：完整工作流和审查边界
-- [`references/investigation-checklist.md`](references/investigation-checklist.md)：调查清单
-- [`references/evidence-ledger.md`](references/evidence-ledger.md)：证据账本字段
-- [`references/field-protocols.md`](references/field-protocols.md)：数值、图像、数据源和网络核查协议
-- [`references/report-templates.md`](references/report-templates.md)：报告结构
-- [`references/writing-guide.md`](references/writing-guide.md)：公开写作与措辞边界
-
-## 线索扩展与证据收口
+### 线索扩展与证据收口
 
 调查会主动利用以下信息扩大筛查：
 
@@ -123,6 +123,15 @@ Chuan Check 默认遵循一条证据链：
 - 审稿周期、作者变更、关注声明、撤稿和期刊公告，用于核对出版流程与官方后续。
 
 这些信息先进入线索表，再通过 DOI、ORCID、机构邮箱、单位时间线、稳定合作关系、具体页表对应或官方通知逐步确认。报告会清楚标记哪些是观察事实、调查推断、继续追查的线索，以及尚未解决的问题；证据不足时保留开放结论，而不是提前替材料作出定性。
+
+详细模板见：
+
+- [`SKILL.md`](SKILL.md)：完整工作流和审查边界
+- [`references/investigation-checklist.md`](references/investigation-checklist.md)：调查清单
+- [`references/evidence-ledger.md`](references/evidence-ledger.md)：证据账本字段
+- [`references/field-protocols.md`](references/field-protocols.md)：数值、图像、数据源和网络核查协议
+- [`references/report-templates.md`](references/report-templates.md)：报告结构
+- [`references/writing-guide.md`](references/writing-guide.md)：公开写作与措辞边界
 
 ## 许可
 
