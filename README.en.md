@@ -1,3 +1,5 @@
+<div align="center">
+
 ![Chuan Check project banner](assets/chuan-check-banner.png)
 
 <p align="center">
@@ -13,6 +15,8 @@
 **Research integrity checks for manuscripts and published papers.** Ask the agent to compare a figure, calculation or citation with the underlying evidence. Record page numbers, what can be verified and what still needs clarification. A discrepancy alone does not establish misconduct.
 
 [Quick start](#quick-start) · [Checklist](references/investigation-checklist.md) · [Evidence ledger](references/evidence-ledger.md)
+
+</div>
 
 Names, affiliations and collaborations help identify sources and resolve identities. Base findings about a paper on its text, data and verifiable records.
 

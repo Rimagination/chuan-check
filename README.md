@@ -1,3 +1,5 @@
+<div align="center">
+
 ![Chuan Check project banner](assets/chuan-check-banner.png)
 
 <p align="center">
@@ -13,6 +15,8 @@
 **投稿前自检或复核一篇已发表的论文。** 提供论文 PDF、DOI 或稿件，指定要检查的图表、数据、方法或引用。Chuan Check 会区分可复核的事实、需要作者说明的问题和暂时没有证据支持的推测。
 
 [一分钟开始](#一分钟开始) · [核查清单](references/investigation-checklist.md) · [证据账本](references/evidence-ledger.md)
+
+</div>
 
 姓名、单位与合作关系只用于核对身份和查找材料。对论文的判断应以原文、数据和可核实的记录为依据。
 
